@@ -9,6 +9,7 @@ h1 { font-size: 1.8rem; margin: 0; }
 h2 { margin-top: 0; }
 nav { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0 24px; }
 nav a { padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; }
+.store { display: block; margin: 16px 0 0; padding: 12px 18px; border-radius: 14px; background: var(--accent); color: #fff; text-align: center; text-decoration: none; font-weight: 700; }
 section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; margin-bottom: 20px; }
 a { color: var(--accent); }
 .soft { color: var(--soft); font-size: .92rem; }
